@@ -13,3 +13,12 @@ Here you have a list of all the available configurations for the CLI Arguments:
   * Minecraft Arguments:
     * `--mc.*`: Use this argument to pass a specific command to the server cli. For example `--mc.nogui` executes `-nogui`.
     * `--mcdd.*`: Like `--mc.*` passes a specific command to the server cli, but using double dash. For example `--mcdd.help` executes `--help`.
+
+# Compatibility Mode
+If your host or server doesn't allow the usage of custom variables like `--mc.nogui`, you can add the environment variable `SJ_COMPATIBILITY=1` like this:
+
+```sh
+SJ_COMPATIBILITY=1 java -jar ServerJars.jar
+```
+
+This will pass all non serverjars arguments directly to the cli without the need of using `--mc` or `--mcdd`
