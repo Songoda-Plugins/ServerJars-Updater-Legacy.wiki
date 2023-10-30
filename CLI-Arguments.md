@@ -22,3 +22,8 @@ SJ_COMPATIBILITY=1 java -jar ServerJars.jar
 ```
 
 This will pass all non serverjars arguments directly to the cli without the need of using `--mc` or `--mcdd`
+
+
+# What about system properties?
+
+System properties can't be controlled, so you're free to use them :D
